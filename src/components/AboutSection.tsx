@@ -42,7 +42,7 @@ export default function AboutSection() {
           <p>
             This is my personal space for my professional journey, projects,
             experiments, learnings, ideas, and the things I&apos;m passionate
-            about.
+            about. (Based in Bangalore, India.)
           </p>
         </div>
       </div>
@@ -122,7 +122,6 @@ export default function AboutSection() {
               experimenting with ideas, shaping meaningful experiences, and
               bringing personal projects to life. It&apos;s where technical
               learning meets imagination and a personal point of view.
-              (Based in Bangalore, India.)
             </p>
           </article>
         </div>
