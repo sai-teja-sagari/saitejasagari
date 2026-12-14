@@ -42,7 +42,7 @@ export default function AboutSection() {
           <p>
             This is my personal space for my professional journey, projects,
             experiments, learnings, ideas, and the things I&apos;m passionate
-            about. (Based in Bangalore, India.)
+            about.
           </p>
         </div>
       </div>
