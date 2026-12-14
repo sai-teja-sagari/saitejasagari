@@ -122,6 +122,7 @@ export default function AboutSection() {
               experimenting with ideas, shaping meaningful experiences, and
               bringing personal projects to life. It&apos;s where technical
               learning meets imagination and a personal point of view.
+              (Based in Bangalore, India.)
             </p>
           </article>
         </div>
